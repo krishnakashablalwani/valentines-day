@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Be My Valentine? 💘</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div id="hearts-bg"></div>
+    <main id="app" aria-live="polite">
+        <!-- Start Screen -->
+        <section id="start" class="card visible">
+            <h1 class="title">Be My Valentine? 💖</h1>
+            <p class="subtitle">A tiny quiz about us — ready?</p>
+            <label class="name-label" for="name">Your name</label>
+            <input id="name" type="text" placeholder="Name" maxlength="40" required />
+            <button id="startBtn" class="primary">Start the quiz</button>
+            <p class="hint">You can answer Yes or No — no pressure 😄</p>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz" class="card" aria-hidden="true">
+            <div class="progress">
+                <div id="progressBar" class="bar"></div>
+                <div id="progressText" class="text">Question 1 / 5</div>
+            </div>
+            <h2 id="question" class="question">Loading…</h2>
+            <div class="actions">
+                <button id="yesBtn" class="yes">Yes 💗</button>
+                <button id="noBtn" class="no">No 🙈</button>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result" class="card" aria-hidden="true">
+            <h2 id="resultTitle" class="title">All done!</h2>
+            <p id="resultMessage" class="subtitle"></p>
+            <div id="valentineChoice" class="valentine-choice" style="display: none;">
+                <p class="valentine-question">So... will you be my Valentine? 💖</p>
+                <div class="valentine-buttons">
+                    <button id="yesBtn1" class="valentine-yes">Yes! 💕</button>
+                    <button id="yesBtn2" class="valentine-yes">Yes!! 💗</button>
+                </div>
+            </div>
+            <div class="result-actions">
+                <button id="retryBtn" class="secondary">Try again</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
